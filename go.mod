@@ -1,6 +1,8 @@
 module github.com/doomsday-project/doomsday
 
-go 1.24.3
+go 1.26.0
+
+toolchain go1.26.4
 
 require (
 	code.cloudfoundry.org/credhub-cli v0.0.0-20240617130427-da5c8e6f4033
