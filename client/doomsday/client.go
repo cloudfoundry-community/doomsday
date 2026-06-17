@@ -10,7 +10,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/doomsday-project/doomsday/server/auth"
+	"github.com/cloudfoundry-community/doomsday/server/auth"
 )
 
 type Client struct {

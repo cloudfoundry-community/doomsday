@@ -1,4 +1,4 @@
-module github.com/doomsday-project/doomsday
+module github.com/cloudfoundry-community/doomsday
 
 go 1.26.0
 

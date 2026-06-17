@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/doomsday-project/doomsday/server/logger"
+	"github.com/cloudfoundry-community/doomsday/server/logger"
 )
 
 type taskKind uint

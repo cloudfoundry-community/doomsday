@@ -12,11 +12,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/doomsday-project/doomsday/client/doomsday"
-	"github.com/doomsday-project/doomsday/server/auth"
-	"github.com/doomsday-project/doomsday/server/logger"
-	"github.com/doomsday-project/doomsday/storage"
-	"github.com/doomsday-project/doomsday/version"
+	"github.com/cloudfoundry-community/doomsday/client/doomsday"
+	"github.com/cloudfoundry-community/doomsday/server/auth"
+	"github.com/cloudfoundry-community/doomsday/server/logger"
+	"github.com/cloudfoundry-community/doomsday/storage"
+	"github.com/cloudfoundry-community/doomsday/version"
 	"github.com/gorilla/mux"
 )
 

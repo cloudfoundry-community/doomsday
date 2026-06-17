@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/doomsday-project/doomsday/server/logger"
+	"github.com/cloudfoundry-community/doomsday/server/logger"
 	yaml "gopkg.in/yaml.v3"
 )
 

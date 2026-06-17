@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"code.cloudfoundry.org/credhub-cli/credhub"
-	"github.com/doomsday-project/doomsday/storage/uaa"
+	"github.com/cloudfoundry-community/doomsday/storage/uaa"
 )
 
 type ConfigServerAccessor struct {

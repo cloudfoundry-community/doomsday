@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/doomsday-project/doomsday/storage/uaa"
+	"github.com/cloudfoundry-community/doomsday/storage/uaa"
 )
 
 type OmAccessor struct {

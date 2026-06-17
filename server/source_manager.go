@@ -5,8 +5,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/doomsday-project/doomsday/client/doomsday"
-	"github.com/doomsday-project/doomsday/server/logger"
+	"github.com/cloudfoundry-community/doomsday/client/doomsday"
+	"github.com/cloudfoundry-community/doomsday/server/logger"
 )
 
 const (
