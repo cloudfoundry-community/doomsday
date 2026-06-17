@@ -8,8 +8,8 @@ import (
 	"net/url"
 	"os"
 
-	"github.com/doomsday-project/doomsday/client/doomsday"
-	"github.com/doomsday-project/doomsday/version"
+	"github.com/cloudfoundry-community/doomsday/client/doomsday"
+	"github.com/cloudfoundry-community/doomsday/version"
 	"github.com/cloudfoundry-community/goutils/ansi"
 	kingpin "github.com/alecthomas/kingpin/v2"
 )

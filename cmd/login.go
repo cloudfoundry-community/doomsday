@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/doomsday-project/doomsday/server/auth"
+	"github.com/cloudfoundry-community/doomsday/server/auth"
 	"golang.org/x/crypto/ssh/terminal"
 )
 

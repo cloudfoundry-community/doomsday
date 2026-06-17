@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/doomsday-project/doomsday/client/doomsday"
-	"github.com/doomsday-project/doomsday/server/logger"
-	"github.com/doomsday-project/doomsday/server/notify"
-	"github.com/doomsday-project/doomsday/server/notify/backend"
-	"github.com/doomsday-project/doomsday/server/notify/schedule"
+	"github.com/cloudfoundry-community/doomsday/client/doomsday"
+	"github.com/cloudfoundry-community/doomsday/server/logger"
+	"github.com/cloudfoundry-community/doomsday/server/notify"
+	"github.com/cloudfoundry-community/doomsday/server/notify/backend"
+	"github.com/cloudfoundry-community/doomsday/server/notify/schedule"
 )
 
 type notifier struct {

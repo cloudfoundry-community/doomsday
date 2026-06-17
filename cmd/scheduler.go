@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/doomsday-project/doomsday/client/doomsday"
+	"github.com/cloudfoundry-community/doomsday/client/doomsday"
 	"github.com/olekukonko/tablewriter"
 )
 

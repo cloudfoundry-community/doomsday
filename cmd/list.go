@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/doomsday-project/doomsday/client/doomsday"
-	"github.com/doomsday-project/doomsday/duration"
+	"github.com/cloudfoundry-community/doomsday/client/doomsday"
+	"github.com/cloudfoundry-community/doomsday/duration"
 	"github.com/olekukonko/tablewriter"
 	"github.com/cloudfoundry-community/goutils/ansi"
 )

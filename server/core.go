@@ -10,7 +10,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/doomsday-project/doomsday/storage"
+	"github.com/cloudfoundry-community/doomsday/storage"
 	yaml "gopkg.in/yaml.v3"
 )
 

@@ -4,8 +4,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/doomsday-project/doomsday/server/logger"
-	"github.com/doomsday-project/doomsday/storage"
+	"github.com/cloudfoundry-community/doomsday/server/logger"
+	"github.com/cloudfoundry-community/doomsday/storage"
 )
 
 type Source struct {
