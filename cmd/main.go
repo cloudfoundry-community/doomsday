@@ -10,7 +10,7 @@ import (
 
 	"github.com/cloudfoundry-community/doomsday/client/doomsday"
 	"github.com/cloudfoundry-community/doomsday/version"
-	"github.com/cloudfoundry-community/goutils/ansi"
+	"github.com/cloudfoundry-community/doomsday/internal/ansi"
 	kingpin "github.com/alecthomas/kingpin/v2"
 )
 

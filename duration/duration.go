@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/cloudfoundry-community/goutils/ansi"
+	"github.com/cloudfoundry-community/doomsday/internal/ansi"
 )
 
 //Format takes a duration and outputs a string representing that duration

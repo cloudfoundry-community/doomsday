@@ -5,7 +5,7 @@ import (
 	"os"
 
 	"github.com/olekukonko/tablewriter"
-	"github.com/cloudfoundry-community/goutils/ansi"
+	"github.com/cloudfoundry-community/doomsday/internal/ansi"
 )
 
 type targetsCmd struct {
