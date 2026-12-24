@@ -8,7 +8,7 @@ import (
 
 	"github.com/cloudfoundry-community/doomsday/server/auth"
 	"github.com/cloudfoundry-community/doomsday/server/notify"
-	yaml "gopkg.in/yaml.v3"
+	yaml "go.yaml.in/yaml/v3"
 )
 
 type Config struct {

@@ -11,7 +11,7 @@ import (
 	"sync"
 
 	"github.com/cloudfoundry-community/doomsday/storage"
-	yaml "gopkg.in/yaml.v3"
+	yaml "go.yaml.in/yaml/v3"
 )
 
 type Core struct {
