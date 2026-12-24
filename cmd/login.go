@@ -5,7 +5,7 @@ import (
 	"os"
 
 	"github.com/cloudfoundry-community/doomsday/server/auth"
-	"golang.org/x/crypto/ssh/terminal"
+	"golang.org/x/term"
 )
 
 type loginCmd struct {
@@ -55,7 +55,7 @@ func (l *loginCmd) handleUserpass() (string, error) {
 
 	if l.Password == nil || *l.Password == "" {
 		fmt.Printf("Password: ")
-		tmpPass, err := terminal.ReadPassword(int(os.Stdin.Fd()))
+		tmpPass, err := term.ReadPassword(int(os.Stdin.Fd()))
 		fmt.Println("")
 		if err != nil {
 			return "", err
