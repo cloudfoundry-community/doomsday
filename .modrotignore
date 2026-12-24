@@ -1,0 +1,8 @@
+# 2026-12-24 keep: latest tag, no successor
+github.com/gorilla/mux
+# 2026-12-24 keep: latest tag, no successor needed
+github.com/pborman/uuid
+# 2026-12-24 keep: latest major and tag
+github.com/robfig/cron/v3
+# 2026-12-24 keep: no successor, small Shout client
+github.com/thomasmitchell/go-shout
