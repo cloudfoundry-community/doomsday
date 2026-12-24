@@ -10,7 +10,7 @@ require (
 	github.com/mattn/go-isatty v0.0.24
 	github.com/olekukonko/tablewriter v0.0.6-0.20230925090304-df64c4bbad77
 	github.com/pborman/uuid v1.2.1
-	github.com/robfig/cron v1.2.0
+	github.com/robfig/cron/v3 v3.0.1
 	github.com/thomasmitchell/go-shout v0.0.0-20200117221442-ad6c1a8d1669
 	go.yaml.in/yaml/v3 v3.0.6
 	golang.org/x/term v0.49.0
