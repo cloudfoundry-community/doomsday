@@ -217,6 +217,11 @@ func recurseTree(obj interface{}, curPath []string) (ret []YAMLKey) {
 			Path:  treePath(curPath),
 			Value: t,
 		})
+	//yaml.v3 gives this type to a map whose keys are all strings
+	case map[string]interface{}:
+		for k, v := range t {
+			ret = append(ret, recurseTree(v, append(curPath, k))...)
+		}
 	case map[interface{}]interface{}:
 		for k, v := range t {
 			var kAsString string
