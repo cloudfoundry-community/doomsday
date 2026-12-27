@@ -3,6 +3,7 @@ package storage
 import (
 	"crypto/tls"
 	"crypto/x509"
+	"encoding/json"
 	"fmt"
 	"io"
 	"net/http"
@@ -134,10 +135,11 @@ func newVaultAccessor(conf VaultConfig) (*VaultAccessor, vaultAuthMetadata, erro
 }
 
 //Get attempts to get the secret stored at the requested backend path and
-// return it as a map.
+// return it as a map. Vault can hold any JSON value under a key, and a value
+// that isn't a string is returned as its JSON text.
 func (v *VaultAccessor) Get(path string) (map[string]string, error) {
-	ret := make(map[string]string)
-	_, err := v.client.Get(path, &ret, nil)
+	values := make(map[string]json.RawMessage)
+	_, err := v.client.Get(path, &values, nil)
 	if err != nil {
 		//This might be worth checking to see if
 		// 1. The mount is v2
@@ -147,6 +149,15 @@ func (v *VaultAccessor) Get(path string) (map[string]string, error) {
 		if vaultkv.IsNotFound(err) {
 			err = nil
 		}
+	}
+
+	ret := make(map[string]string, len(values))
+	for key, value := range values {
+		var str string
+		if json.Unmarshal(value, &str) != nil {
+			str = string(value)
+		}
+		ret[key] = str
 	}
 	return ret, err
 }
